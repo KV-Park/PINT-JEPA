@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PINT-JEPA | Project Page</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #203047;
+  background: #f5f7fb;
+  line-height: 1.8;
+}
+header {
+  background: #10243e;
+  color: white;
+  padding: 70px 24px;
+  text-align: center;
+}
+h1 {
+  font-size: clamp(40px, 7vw, 64px);
+  margin: 0;
+}
+.subtitle {
+  max-width: 850px;
+  margin: 16px auto;
+  font-size: 23px;
+}
+.authors {
+  font-size: 19px;
+  margin-top: 24px;
+}
+.affiliation {
+  color: #becfe2;
+}
+.links {
+  margin-top: 28px;
+}
+.links a {
+  display: inline-block;
+  padding: 10px 22px;
+  margin: 5px;
+  background: white;
+  color: #10243e;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.links a:hover {
+  background: #d5e5fa;
+}
+main {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+section {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  border: 1px solid #e1e7ef;
+}
+h2 {
+  color: #163b65;
+  margin-top: 0;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+.card {
+  background: #eef4fb;
+  padding: 20px;
+  border-radius: 8px;
+}
+pre {
+  background: #eef2f7;
+  padding: 20px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+button {
+  border: 0;
+  background: #163b65;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #65758b;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>PINT-JEPA</h1>
+
+  <div class="subtitle">
+    Spatiotemporal Physics-Informed Joint-Embedding
+    Predictive Architectures for Scientific Forecasting
+  </div>
+
+  <div class="authors">
+    Keonvin Park &nbsp;·&nbsp; Yeonseok Lee
+  </div>
+
+  <div class="affiliation">
+    Seoul National University &nbsp;·&nbsp; SLING AI Inc.
+  </div>
+
+  <div class="links">
+    <a href="https://arxiv.org/abs/2612.37399">Paper</a>
+    <a href="https://github.com/ylee-sling/PINT-JEPA">GitHub</a>
+    <a href="https://huggingface.co/ylee-sling/PINT-JEPA-checkpoints">
+      Model Checkpoints
+    </a>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <h2>Abstract</h2>
+  <p>
+    PINT-JEPA is a spatiotemporal physics-informed
+    learning framework that integrates Joint-Embedding
+    Predictive Architectures with physical regularization
+    for scientific forecasting. The framework models
+    environmental dynamics in latent space while
+    encouraging physically consistent predictions
+    through temporal, spatial, and coupled constraints.
+  </p>
+</section>
+
+<section>
+  <h2>Key Contributions</h2>
+  <div class="cards">
+    <div class="card">
+      <strong>Physics-Informed Learning</strong>
+      <p>ODE- and PDE-based physical regularization.</p>
+    </div>
+    <div class="card">
+      <strong>Latent World Modeling</strong>
+      <p>Spatiotemporal prediction in representation space.</p>
+    </div>
+    <div class="card">
+      <strong>Scientific Forecasting</strong>
+      <p>Long-horizon environmental prediction using ERA5.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Methodology</h2>
+  <p>
+    PINT-JEPA combines spatiotemporal encoding,
+    joint-embedding latent prediction, and physical-state
+    decoding with physics-informed training objectives.
+  </p>
+  <!-- Upload an architecture figure and insert it here. -->
+</section>
+
+<section>
+  <h2>Research Resources</h2>
+  <ul>
+    <li>
+      <a href="https://arxiv.org/abs/2612.37399">
+        PINT-JEPA Preprint
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/ylee-sling/PINT-JEPA">
+        Source Code
+      </a>
+    </li>
+    <li>
+      <a href="https://huggingface.co/ylee-sling/PINT-JEPA-checkpoints">
+        Pretrained Model Checkpoints
+      </a>
+    </li>
+    <li>
+      <a href="https://arxiv.org/abs/2502.04018">
+        Previous Work: PINT (ICLR 2025 Workshop)
+      </a>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Citation</h2>
+  <pre id="bibtex">@article{park2026pintjepa,
+  title={PINT-JEPA: Spatiotemporal Physics-Informed
+    Joint-Embedding Predictive Architectures
+    for Scientific Forecasting},
+  author={Park, Keonvin and Lee, Yeonseok},
+  journal={arXiv preprint arXiv:2612.37399},
+  year={2026}
+}</pre>
+  <button onclick="navigator.clipboard.writeText(
+    document.getElementById('bibtex').innerText)">
+    Copy BibTeX
+  </button>
+</section>
+
+</main>
+
+<footer>
+  PINT-JEPA · Seoul National University ×
+  <a href="https://sling.ai.kr/">SLING AI Inc.</a>
+</footer>
+
+</body>
+</html>
